@@ -22,6 +22,8 @@ config/icon="res://icon.svg"
 [autoload]
 
 GlobalVars="*uid://bxveutxous1av"
+SaveSystem="*uid://c7th28rmiu2as"
+GameState="*uid://cpo0gdesmbvug"
 
 [display]
 

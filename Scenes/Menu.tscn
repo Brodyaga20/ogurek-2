@@ -1,3 +1,48 @@
 [gd_scene format=3 uid="uid://cvadu51af8odb"]
 
+[ext_resource type="Script" uid="uid://djh8wstv7r8yt" path="res://Scripts/SceneRoots/Main.gd" id="1_idohh"]
+[ext_resource type="Texture2D" uid="uid://bqcb7771yo7y8" path="res://Resources/Textures/Menu/Background.png" id="2_wfhf6"]
+[ext_resource type="Texture2D" uid="uid://dbgqucysdi3ib" path="res://Resources/Textures/Menu/Button1.png" id="3_3jcrr"]
+[ext_resource type="Texture2D" uid="uid://c06t48tjcgt6h" path="res://Resources/Textures/Menu/Button2.png" id="4_aobxe"]
+[ext_resource type="Texture2D" uid="uid://cpysdqtkw65kf" path="res://Resources/Textures/Menu/Button3.png" id="5_ab40c"]
+[ext_resource type="Texture2D" uid="uid://d2vutvsta1p1v" path="res://Resources/Textures/Menu/Button4.png" id="6_sjh0l"]
+
 [node name="Menu" type="Node2D" unique_id=1788889743]
+script = ExtResource("1_idohh")
+
+[node name="Background" type="Sprite2D" parent="." unique_id=159555593]
+position = Vector2(960, 540)
+texture = ExtResource("2_wfhf6")
+
+[node name="NewGameButton" type="TextureButton" parent="." unique_id=1527016787]
+offset_left = 394.0
+offset_top = 168.0
+offset_right = 594.0
+offset_bottom = 318.0
+texture_normal = ExtResource("3_3jcrr")
+
+[node name="ContinueButton" type="TextureButton" parent="." unique_id=1979369137]
+offset_left = 391.0
+offset_top = 342.0
+offset_right = 591.0
+offset_bottom = 492.0
+texture_normal = ExtResource("4_aobxe")
+
+[node name="SettingsButton" type="TextureButton" parent="." unique_id=2129561056]
+offset_left = 393.0
+offset_top = 516.0
+offset_right = 593.0
+offset_bottom = 666.0
+texture_normal = ExtResource("5_ab40c")
+
+[node name="ExitButton" type="TextureButton" parent="." unique_id=615119845]
+offset_left = 392.0
+offset_top = 693.0
+offset_right = 592.0
+offset_bottom = 843.0
+texture_normal = ExtResource("6_sjh0l")
+
+[connection signal="pressed" from="NewGameButton" to="." method="_on_new_game_button_pressed"]
+[connection signal="pressed" from="ContinueButton" to="." method="_on_continue_button_pressed"]
+[connection signal="pressed" from="SettingsButton" to="." method="_on_settings_button_pressed"]
+[connection signal="pressed" from="ExitButton" to="." method="_on_exit_button_pressed"]
